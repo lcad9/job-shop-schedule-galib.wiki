@@ -1,4 +1,6 @@
-# Welcome to the Genetic Algorithm Continuos (GAC) wiki!
+# Welcome to the Genetic Algorithm Continuos (GAC) wiki! 
+* [Wiki Portuguese](https://github.com/lcad9/job-shop-schedule-galib/wiki/Home-pt)
+
 This repository has the purpose of allowing the project to be shared so that interested parties have access in a practical way and that they always have updated material.
 This 
 **(Still in updating)**
